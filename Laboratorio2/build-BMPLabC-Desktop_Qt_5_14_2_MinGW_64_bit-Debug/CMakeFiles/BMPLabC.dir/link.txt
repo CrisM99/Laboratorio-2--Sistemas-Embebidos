@@ -1,0 +1,3 @@
+C:\CMake\bin\cmake.exe -E rm -f CMakeFiles\BMPLabC.dir/objects.a
+C:\Qt5\Tools\mingw730_64\bin\ar.exe qc CMakeFiles\BMPLabC.dir/objects.a @CMakeFiles\BMPLabC.dir\objects1.rsp
+C:\Qt5\Tools\mingw730_64\bin\gcc.exe -g -Wl,--whole-archive CMakeFiles\BMPLabC.dir/objects.a -Wl,--no-whole-archive -o BMPLabC.exe -Wl,--out-implib,libBMPLabC.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\BMPLabC.dir\linklibs.rsp
